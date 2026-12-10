@@ -1,5 +1,4 @@
 date_key,full_date,year,quarter,month,month_name,year_month,week_of_year,day_of_week,is_weekend
-20250618,2025-06-18,2025,2,6,Jun,2025-06,25,Wed,0
 20250619,2025-06-19,2025,2,6,Jun,2025-06,25,Thu,0
 20250620,2025-06-20,2025,2,6,Jun,2025-06,25,Fri,0
 20250621,2025-06-21,2025,2,6,Jun,2025-06,25,Sat,1
