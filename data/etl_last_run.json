@@ -1,14 +1,14 @@
 {
-  "started_at": "2026-12-18T05:47:26+00:00",
-  "duration_sec": 1.66,
+  "started_at": "2026-12-19T05:38:10+00:00",
+  "duration_sec": 1.02,
   "rows_loaded": {
-    "dim_date": 574,
+    "dim_date": 573,
     "dim_supplier": 12,
     "dim_warehouse": 4,
     "dim_product": 40,
     "fact_sales": 86400,
     "fact_inventory": 86400,
-    "fact_purchase_orders": 4101
+    "fact_purchase_orders": 4136
   },
   "rejected_rows": {
     "purchase_orders": 6
@@ -27,13 +27,13 @@
       "rows": 86400
     },
     "fact_purchase_orders": {
-      "source_rows": 4132,
+      "source_rows": 4167,
       "duplicates_removed": 25,
       "rejected": 6,
-      "rows": 4101
+      "rows": 4136
     },
     "dim_date": {
-      "rows": 574
+      "rows": 573
     },
     "dim_supplier": {
       "rows": 12
