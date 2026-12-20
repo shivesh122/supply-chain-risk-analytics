@@ -1,5 +1,4 @@
 date_key,full_date,year,quarter,month,month_name,year_month,week_of_year,day_of_week,is_weekend
-20250628,2025-06-28,2025,2,6,Jun,2025-06,26,Sat,1
 20250629,2025-06-29,2025,2,6,Jun,2025-06,26,Sun,1
 20250630,2025-06-30,2025,2,6,Jun,2025-06,27,Mon,0
 20250701,2025-07-01,2025,3,7,Jul,2025-07,27,Tue,0
@@ -572,3 +571,5 @@ date_key,full_date,year,quarter,month,month_name,year_month,week_of_year,day_of_
 20270119,2027-01-19,2027,1,1,Jan,2027-01,3,Tue,0
 20270120,2027-01-20,2027,1,1,Jan,2027-01,3,Wed,0
 20270121,2027-01-21,2027,1,1,Jan,2027-01,3,Thu,0
+20270122,2027-01-22,2027,1,1,Jan,2027-01,3,Fri,0
+20270123,2027-01-23,2027,1,1,Jan,2027-01,3,Sat,1
